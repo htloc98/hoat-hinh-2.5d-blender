@@ -10,3 +10,6 @@ tex/
 frames*/
 renders/
 build/
+frames.txt
+captions.ass
+voice.json
