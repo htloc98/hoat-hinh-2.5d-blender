@@ -1,0 +1,1029 @@
+{
+ "words": [
+  {
+   "word": "In",
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "word": "Japan,",
+   "start": 0.12,
+   "end": 0.56
+  },
+  {
+   "word": "every",
+   "start": 1.12,
+   "end": 1.52
+  },
+  {
+   "word": "corner",
+   "start": 1.52,
+   "end": 2.0
+  },
+  {
+   "word": "holds",
+   "start": 2.0,
+   "end": 2.54
+  },
+  {
+   "word": "a",
+   "start": 2.54,
+   "end": 2.74
+  },
+  {
+   "word": "spirit.",
+   "start": 2.74,
+   "end": 3.1
+  },
+  {
+   "word": "Mountains,",
+   "start": 3.78,
+   "end": 4.18
+  },
+  {
+   "word": "rivers,",
+   "start": 4.74,
+   "end": 4.94
+  },
+  {
+   "word": "trees,",
+   "start": 5.42,
+   "end": 5.8
+  },
+  {
+   "word": "and",
+   "start": 6.5,
+   "end": 6.66
+  },
+  {
+   "word": "even",
+   "start": 6.66,
+   "end": 7.0
+  },
+  {
+   "word": "your",
+   "start": 7.0,
+   "end": 7.22
+  },
+  {
+   "word": "bathroom.",
+   "start": 7.22,
+   "end": 7.78
+  },
+  {
+   "word": "Yes,",
+   "start": 8.56,
+   "end": 8.94
+  },
+  {
+   "word": "there",
+   "start": 9.26,
+   "end": 9.5
+  },
+  {
+   "word": "is",
+   "start": 9.5,
+   "end": 9.68
+  },
+  {
+   "word": "a",
+   "start": 9.68,
+   "end": 9.82
+  },
+  {
+   "word": "literal",
+   "start": 9.82,
+   "end": 10.44
+  },
+  {
+   "word": "Toilet",
+   "start": 10.44,
+   "end": 11.16
+  },
+  {
+   "word": "God.",
+   "start": 11.16,
+   "end": 11.62
+  },
+  {
+   "word": "Meet",
+   "start": 12.6,
+   "end": 13.0
+  },
+  {
+   "word": "Kawaya-no-kami,",
+   "start": 13.0,
+   "end": 14.4
+  },
+  {
+   "word": "an",
+   "start": 14.94,
+   "end": 15.08
+  },
+  {
+   "word": "ancient",
+   "start": 15.08,
+   "end": 15.52
+  },
+  {
+   "word": "Shinto",
+   "start": 15.52,
+   "end": 16.08
+  },
+  {
+   "word": "deity.",
+   "start": 16.08,
+   "end": 16.5
+  },
+  {
+   "word": "You",
+   "start": 17.34,
+   "end": 17.54
+  },
+  {
+   "word": "might",
+   "start": 17.54,
+   "end": 17.66
+  },
+  {
+   "word": "think",
+   "start": 17.66,
+   "end": 17.88
+  },
+  {
+   "word": "this",
+   "start": 17.88,
+   "end": 18.08
+  },
+  {
+   "word": "sounds",
+   "start": 18.08,
+   "end": 18.38
+  },
+  {
+   "word": "like",
+   "start": 18.38,
+   "end": 18.6
+  },
+  {
+   "word": "a",
+   "start": 18.6,
+   "end": 18.7
+  },
+  {
+   "word": "joke.",
+   "start": 18.7,
+   "end": 19.04
+  },
+  {
+   "word": "But",
+   "start": 19.44,
+   "end": 19.68
+  },
+  {
+   "word": "in",
+   "start": 19.68,
+   "end": 19.8
+  },
+  {
+   "word": "old",
+   "start": 19.8,
+   "end": 20.06
+  },
+  {
+   "word": "Japan,",
+   "start": 20.06,
+   "end": 20.58
+  },
+  {
+   "word": "people",
+   "start": 20.92,
+   "end": 21.26
+  },
+  {
+   "word": "took",
+   "start": 21.26,
+   "end": 21.56
+  },
+  {
+   "word": "him",
+   "start": 21.56,
+   "end": 21.72
+  },
+  {
+   "word": "seriously.",
+   "start": 21.72,
+   "end": 22.34
+  },
+  {
+   "word": "Because",
+   "start": 22.82,
+   "end": 23.2
+  },
+  {
+   "word": "he",
+   "start": 23.2,
+   "end": 23.5
+  },
+  {
+   "word": "held",
+   "start": 23.5,
+   "end": 23.78
+  },
+  {
+   "word": "the",
+   "start": 23.78,
+   "end": 23.96
+  },
+  {
+   "word": "power",
+   "start": 23.96,
+   "end": 24.38
+  },
+  {
+   "word": "over",
+   "start": 24.38,
+   "end": 24.9
+  },
+  {
+   "word": "beauty.",
+   "start": 24.9,
+   "end": 25.32
+  },
+  {
+   "word": "Long",
+   "start": 26.28,
+   "end": 26.64
+  },
+  {
+   "word": "ago,",
+   "start": 26.64,
+   "end": 27.04
+  },
+  {
+   "word": "toilets",
+   "start": 27.24,
+   "end": 27.7
+  },
+  {
+   "word": "were",
+   "start": 27.7,
+   "end": 28.06
+  },
+  {
+   "word": "dark,",
+   "start": 28.06,
+   "end": 28.56
+  },
+  {
+   "word": "dangerous",
+   "start": 28.84,
+   "end": 29.32
+  },
+  {
+   "word": "places.",
+   "start": 29.32,
+   "end": 29.9
+  },
+  {
+   "word": "So",
+   "start": 30.38,
+   "end": 30.7
+  },
+  {
+   "word": "a",
+   "start": 30.7,
+   "end": 30.86
+  },
+  {
+   "word": "protective",
+   "start": 30.86,
+   "end": 31.22
+  },
+  {
+   "word": "spirit",
+   "start": 31.22,
+   "end": 31.82
+  },
+  {
+   "word": "was",
+   "start": 31.82,
+   "end": 32.04
+  },
+  {
+   "word": "deeply",
+   "start": 32.04,
+   "end": 32.54
+  },
+  {
+   "word": "needed.",
+   "start": 32.54,
+   "end": 32.96
+  },
+  {
+   "word": "Kawaya-no-kami",
+   "start": 34.12,
+   "end": 34.84
+  },
+  {
+   "word": "was",
+   "start": 34.84,
+   "end": 35.2
+  },
+  {
+   "word": "linked",
+   "start": 35.2,
+   "end": 35.5
+  },
+  {
+   "word": "to",
+   "start": 35.5,
+   "end": 35.78
+  },
+  {
+   "word": "fertility",
+   "start": 35.78,
+   "end": 36.36
+  },
+  {
+   "word": "and",
+   "start": 36.36,
+   "end": 36.92
+  },
+  {
+   "word": "childbirth.",
+   "start": 36.92,
+   "end": 37.54
+  },
+  {
+   "word": "Expectant",
+   "start": 38.1,
+   "end": 38.66
+  },
+  {
+   "word": "mothers",
+   "start": 38.66,
+   "end": 38.98
+  },
+  {
+   "word": "had",
+   "start": 38.98,
+   "end": 39.3
+  },
+  {
+   "word": "one",
+   "start": 39.3,
+   "end": 39.6
+  },
+  {
+   "word": "crucial",
+   "start": 39.6,
+   "end": 40.28
+  },
+  {
+   "word": "daily",
+   "start": 40.28,
+   "end": 40.64
+  },
+  {
+   "word": "chore.",
+   "start": 40.64,
+   "end": 41.12
+  },
+  {
+   "word": "They",
+   "start": 41.7,
+   "end": 41.88
+  },
+  {
+   "word": "had",
+   "start": 41.88,
+   "end": 42.0
+  },
+  {
+   "word": "to",
+   "start": 42.0,
+   "end": 42.1
+  },
+  {
+   "word": "scrub",
+   "start": 42.1,
+   "end": 42.46
+  },
+  {
+   "word": "the",
+   "start": 42.46,
+   "end": 42.76
+  },
+  {
+   "word": "toilet",
+   "start": 42.76,
+   "end": 43.26
+  },
+  {
+   "word": "spotless.",
+   "start": 43.26,
+   "end": 44.18
+  },
+  {
+   "word": "People",
+   "start": 44.98,
+   "end": 45.42
+  },
+  {
+   "word": "believed",
+   "start": 45.42,
+   "end": 45.76
+  },
+  {
+   "word": "a",
+   "start": 45.76,
+   "end": 45.96
+  },
+  {
+   "word": "clean",
+   "start": 45.96,
+   "end": 46.32
+  },
+  {
+   "word": "toilet",
+   "start": 46.32,
+   "end": 46.84
+  },
+  {
+   "word": "blessed",
+   "start": 46.84,
+   "end": 47.2
+  },
+  {
+   "word": "the",
+   "start": 47.2,
+   "end": 47.56
+  },
+  {
+   "word": "baby.",
+   "start": 47.56,
+   "end": 47.82
+  },
+  {
+   "word": "Ensuring",
+   "start": 48.36,
+   "end": 48.74
+  },
+  {
+   "word": "the",
+   "start": 48.74,
+   "end": 48.94
+  },
+  {
+   "word": "child",
+   "start": 48.94,
+   "end": 49.34
+  },
+  {
+   "word": "grew",
+   "start": 49.34,
+   "end": 49.6
+  },
+  {
+   "word": "up",
+   "start": 49.6,
+   "end": 49.78
+  },
+  {
+   "word": "healthy",
+   "start": 49.78,
+   "end": 50.22
+  },
+  {
+   "word": "and",
+   "start": 50.22,
+   "end": 50.42
+  },
+  {
+   "word": "beautiful.",
+   "start": 50.42,
+   "end": 50.9
+  },
+  {
+   "word": "A",
+   "start": 51.76,
+   "end": 51.98
+  },
+  {
+   "word": "dirty",
+   "start": 51.98,
+   "end": 52.32
+  },
+  {
+   "word": "toilet,",
+   "start": 52.32,
+   "end": 52.8
+  },
+  {
+   "word": "however,",
+   "start": 52.84,
+   "end": 53.16
+  },
+  {
+   "word": "brought",
+   "start": 53.44,
+   "end": 53.6
+  },
+  {
+   "word": "the",
+   "start": 53.6,
+   "end": 53.78
+  },
+  {
+   "word": "opposite.",
+   "start": 53.78,
+   "end": 54.18
+  },
+  {
+   "word": "It",
+   "start": 54.18,
+   "end": 54.74
+  },
+  {
+   "word": "was",
+   "start": 54.74,
+   "end": 55.14
+  },
+  {
+   "word": "said",
+   "start": 55.14,
+   "end": 55.36
+  },
+  {
+   "word": "to",
+   "start": 55.36,
+   "end": 55.52
+  },
+  {
+   "word": "cause",
+   "start": 55.52,
+   "end": 55.76
+  },
+  {
+   "word": "difficult",
+   "start": 55.76,
+   "end": 56.2
+  },
+  {
+   "word": "births.",
+   "start": 56.2,
+   "end": 57.06
+  },
+  {
+   "word": "Or",
+   "start": 57.06,
+   "end": 57.2
+  },
+  {
+   "word": "even",
+   "start": 57.2,
+   "end": 57.44
+  },
+  {
+   "word": "curse",
+   "start": 57.44,
+   "end": 57.8
+  },
+  {
+   "word": "the",
+   "start": 57.8,
+   "end": 58.04
+  },
+  {
+   "word": "family",
+   "start": 58.04,
+   "end": 58.46
+  },
+  {
+   "word": "with",
+   "start": 58.46,
+   "end": 58.7
+  },
+  {
+   "word": "bad",
+   "start": 58.7,
+   "end": 59.0
+  },
+  {
+   "word": "luck.",
+   "start": 59.0,
+   "end": 59.3
+  },
+  {
+   "word": "In",
+   "start": 59.94,
+   "end": 60.4
+  },
+  {
+   "word": "some",
+   "start": 60.4,
+   "end": 60.62
+  },
+  {
+   "word": "regions,",
+   "start": 60.62,
+   "end": 60.94
+  },
+  {
+   "word": "families",
+   "start": 61.18,
+   "end": 61.56
+  },
+  {
+   "word": "went",
+   "start": 61.56,
+   "end": 61.78
+  },
+  {
+   "word": "even",
+   "start": 61.78,
+   "end": 62.02
+  },
+  {
+   "word": "further.",
+   "start": 62.02,
+   "end": 62.4
+  },
+  {
+   "word": "On",
+   "start": 63.06,
+   "end": 63.28
+  },
+  {
+   "word": "New",
+   "start": 63.28,
+   "end": 63.46
+  },
+  {
+   "word": "Year's",
+   "start": 63.46,
+   "end": 63.74
+  },
+  {
+   "word": "Eve,",
+   "start": 63.74,
+   "end": 63.98
+  },
+  {
+   "word": "they",
+   "start": 64.28,
+   "end": 64.4
+  },
+  {
+   "word": "lit",
+   "start": 64.4,
+   "end": 64.58
+  },
+  {
+   "word": "candles",
+   "start": 64.58,
+   "end": 65.14
+  },
+  {
+   "word": "inside.",
+   "start": 65.14,
+   "end": 65.82
+  },
+  {
+   "word": "They",
+   "start": 66.44,
+   "end": 66.6
+  },
+  {
+   "word": "placed",
+   "start": 66.6,
+   "end": 66.88
+  },
+  {
+   "word": "fresh",
+   "start": 66.88,
+   "end": 67.28
+  },
+  {
+   "word": "rice",
+   "start": 67.28,
+   "end": 67.66
+  },
+  {
+   "word": "cakes",
+   "start": 67.66,
+   "end": 68.02
+  },
+  {
+   "word": "on",
+   "start": 68.02,
+   "end": 68.26
+  },
+  {
+   "word": "the",
+   "start": 68.26,
+   "end": 68.36
+  },
+  {
+   "word": "floor.",
+   "start": 68.36,
+   "end": 68.68
+  },
+  {
+   "word": "And",
+   "start": 69.04,
+   "end": 69.34
+  },
+  {
+   "word": "everyone",
+   "start": 69.34,
+   "end": 69.86
+  },
+  {
+   "word": "ate",
+   "start": 69.86,
+   "end": 70.16
+  },
+  {
+   "word": "a",
+   "start": 70.16,
+   "end": 70.22
+  },
+  {
+   "word": "bite",
+   "start": 70.22,
+   "end": 70.56
+  },
+  {
+   "word": "to",
+   "start": 70.56,
+   "end": 70.94
+  },
+  {
+   "word": "honor",
+   "start": 70.94,
+   "end": 71.26
+  },
+  {
+   "word": "him.",
+   "start": 71.26,
+   "end": 71.52
+  },
+  {
+   "word": "Centuries",
+   "start": 72.54,
+   "end": 73.18
+  },
+  {
+   "word": "later,",
+   "start": 73.18,
+   "end": 73.56
+  },
+  {
+   "word": "this",
+   "start": 74.04,
+   "end": 74.2
+  },
+  {
+   "word": "belief",
+   "start": 74.2,
+   "end": 74.54
+  },
+  {
+   "word": "still",
+   "start": 74.54,
+   "end": 74.98
+  },
+  {
+   "word": "echoes",
+   "start": 74.98,
+   "end": 75.5
+  },
+  {
+   "word": "today.",
+   "start": 75.5,
+   "end": 75.88
+  },
+  {
+   "word": "It's",
+   "start": 76.62,
+   "end": 76.82
+  },
+  {
+   "word": "one",
+   "start": 76.82,
+   "end": 76.96
+  },
+  {
+   "word": "reason",
+   "start": 76.96,
+   "end": 77.28
+  },
+  {
+   "word": "Japanese",
+   "start": 77.28,
+   "end": 77.66
+  },
+  {
+   "word": "restrooms",
+   "start": 77.66,
+   "end": 78.4
+  },
+  {
+   "word": "are",
+   "start": 78.4,
+   "end": 78.62
+  },
+  {
+   "word": "famously",
+   "start": 78.62,
+   "end": 79.08
+  },
+  {
+   "word": "spotless.",
+   "start": 79.08,
+   "end": 79.74
+  },
+  {
+   "word": "Cleanliness",
+   "start": 80.54,
+   "end": 81.0
+  },
+  {
+   "word": "isn't",
+   "start": 81.0,
+   "end": 81.46
+  },
+  {
+   "word": "just",
+   "start": 81.46,
+   "end": 81.6
+  },
+  {
+   "word": "a",
+   "start": 81.6,
+   "end": 81.74
+  },
+  {
+   "word": "habit,",
+   "start": 81.74,
+   "end": 82.12
+  },
+  {
+   "word": "it's",
+   "start": 82.7,
+   "end": 82.86
+  },
+  {
+   "word": "sacred",
+   "start": 82.86,
+   "end": 83.3
+  },
+  {
+   "word": "respect.",
+   "start": 83.3,
+   "end": 83.78
+  },
+  {
+   "word": "Even",
+   "start": 84.8,
+   "end": 85.02
+  },
+  {
+   "word": "the",
+   "start": 85.02,
+   "end": 85.2
+  },
+  {
+   "word": "humblest",
+   "start": 85.2,
+   "end": 85.72
+  },
+  {
+   "word": "room",
+   "start": 85.72,
+   "end": 86.08
+  },
+  {
+   "word": "deserves",
+   "start": 86.08,
+   "end": 86.46
+  },
+  {
+   "word": "a",
+   "start": 86.46,
+   "end": 86.78
+  },
+  {
+   "word": "little",
+   "start": 86.78,
+   "end": 86.9
+  },
+  {
+   "word": "grace.",
+   "start": 86.9,
+   "end": 87.24
+  },
+  {
+   "word": "So",
+   "start": 88.24,
+   "end": 88.44
+  },
+  {
+   "word": "the",
+   "start": 88.9,
+   "end": 89.1
+  },
+  {
+   "word": "next",
+   "start": 89.1,
+   "end": 89.28
+  },
+  {
+   "word": "time",
+   "start": 89.28,
+   "end": 89.52
+  },
+  {
+   "word": "you",
+   "start": 89.52,
+   "end": 89.68
+  },
+  {
+   "word": "skip",
+   "start": 89.68,
+   "end": 89.94
+  },
+  {
+   "word": "cleaning",
+   "start": 89.94,
+   "end": 90.32
+  },
+  {
+   "word": "yours...",
+   "start": 90.32,
+   "end": 90.74
+  },
+  {
+   "word": "Remember,",
+   "start": 91.52,
+   "end": 91.68
+  },
+  {
+   "word": "a",
+   "start": 92.4,
+   "end": 92.54
+  },
+  {
+   "word": "god",
+   "start": 92.54,
+   "end": 92.92
+  },
+  {
+   "word": "might",
+   "start": 92.92,
+   "end": 93.16
+  },
+  {
+   "word": "be",
+   "start": 93.16,
+   "end": 93.32
+  },
+  {
+   "word": "watching.",
+   "start": 93.32,
+   "end": 93.68
+  },
+  {
+   "word": "And",
+   "start": 94.36,
+   "end": 94.58
+  },
+  {
+   "word": "he",
+   "start": 94.58,
+   "end": 94.7
+  },
+  {
+   "word": "definitely",
+   "start": 94.7,
+   "end": 95.16
+  },
+  {
+   "word": "notices",
+   "start": 95.16,
+   "end": 95.64
+  },
+  {
+   "word": "the",
+   "start": 95.64,
+   "end": 95.92
+  },
+  {
+   "word": "mess.",
+   "start": 95.92,
+   "end": 96.16
+  }
+ ]
+}
