@@ -42,6 +42,10 @@ def cam_shot(name, p0, t0, p1, t1, lens0=38, lens1=None):
     cd.lens = lens0
     cd.clip_start = 0.1
     cd.clip_end = 120.0
+    # Subtle HD-2D EEVEE Depth of Field focused squarely on the target actor plane!
+    cd.dof.use_dof = True
+    cd.dof.focus_distance = max(2.0, (Vector(p0) - Vector(t0)).length)
+    cd.dof.aperture_fstop = 4.6
     co = bpy.data.objects.new('C_' + name, cd)
     link(co, True)
     tgt = empty('T_' + name, t0)
